@@ -1,6 +1,6 @@
 ---
 name: x-ai-articles
-description: Scrape high-quality AI long-form articles and threads from X (Twitter) using OpenClaw browser. Generates a daily digest of the most popular AI-related deep dives, threads (🧵), articles, breakdowns, and tutorials sorted by engagement. Use when the user asks for "X AI articles", "Twitter AI threads", "AI trending posts", "top AI tweets today", "AI长文", "X上的AI文章", or wants a daily AI content digest from X/Twitter. Requires OpenClaw browser with an active X login session (profile=openclaw).
+description: Scrape high-quality AI long-form articles and threads from X (Twitter) using OpenClaw browser. Generates a daily digest of the most popular AI-related deep dives, threads (🧵), articles, breakdowns, and tutorials sorted by engagement. Triggers: /aix command, "X AI articles", "Twitter AI threads", "AI trending posts", "top AI tweets today", "AI长文", "X上的AI文章", or requests for daily AI content digest from X/Twitter. Requires OpenClaw browser with an active X login session (profile=openclaw).
 ---
 
 # X AI Articles Scraper
